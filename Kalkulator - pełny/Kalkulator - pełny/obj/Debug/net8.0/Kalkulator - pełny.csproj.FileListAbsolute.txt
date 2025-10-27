@@ -1,0 +1,14 @@
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\bin\Debug\net8.0\Kalkulator - pełny.exe
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\bin\Debug\net8.0\Kalkulator - pełny.deps.json
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\bin\Debug\net8.0\Kalkulator - pełny.runtimeconfig.json
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\bin\Debug\net8.0\Kalkulator - pełny.dll
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\bin\Debug\net8.0\Kalkulator - pełny.pdb
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\Kalkulator - pełny.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\Kalkulator - pełny.AssemblyInfoInputs.cache
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\Kalkulator - pełny.AssemblyInfo.cs
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\Kalkulator - pełny.csproj.CoreCompileInputs.cache
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\Kalkulator - pełny.dll
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\refint\Kalkulator - pełny.dll
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\Kalkulator - pełny.pdb
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\Kalkulator - pełny.genruntimeconfig.cache
+C:\Users\Patryk\source\repos\Kalkulator - pełny\Kalkulator - pełny\obj\Debug\net8.0\ref\Kalkulator - pełny.dll
